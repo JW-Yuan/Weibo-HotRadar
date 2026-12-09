@@ -1,3 +1,4 @@
+# Register template workflow in the new repository.
 name: Get Hot News
 
 on:
