@@ -69,12 +69,6 @@ platforms:
     - id: "weibo"
       name: "微博"
       expected_domain: "weibo.com"
-    - id: "baidu"
-      name: "百度热搜"
-      expected_domain: "baidu.com"
-    - id: "zhihu"
-      name: "知乎"
-      expected_domain: "zhihu.com"
 
 
 # ===============================================================
